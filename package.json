@@ -1,0 +1,14 @@
+{
+  "name": "meow-mayhem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online Vietnamese cat party card game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
